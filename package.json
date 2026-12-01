@@ -10,7 +10,7 @@
   "scripts": {
     "start": "electron .",
     "dist": "electron-builder --win",
-    "release": "npm version patch -m \"v%s\" && git push --follow-tags"
+    "release": "npm version patch --no-git-tag-version && git add -A && git commit -m \"release\" && git push"
   },
   "dependencies": { "electron-updater": "^6.3.9" },
   "devDependencies": { "electron": "^33.2.1", "electron-builder": "^25.1.8" },
