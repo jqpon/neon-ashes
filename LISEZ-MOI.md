@@ -11,17 +11,15 @@
    git branch -M main
    git remote add origin https://github.com/TON_PSEUDO/neon-ashes.git
    git push -u origin main
-   git tag v0.1.0
-   git push origin v0.1.0
    ```
 4. GitHub Actions construit alors `NEON ASHES Setup 0.1.0.exe` et le publie dans l'onglet **Releases** (3 à 5 minutes). Installe-le.
 
 ## 2. Publier une mise à jour
 1. Remplace `game/index.html` par la nouvelle version du jeu.
-2. `git add . && git commit -m "…"`
-3. `npm run release` (monte la version, crée le tag `vX.Y.Z` et le pousse).
-4. Le .exe est reconstruit tout seul. Les joueurs reçoivent la mise à jour au prochain lancement
-   (ou dans les 30 min si le jeu est ouvert) : le jeu propose « Redémarrer maintenant ».
+2. `npm run release` (monte la version, commit, push). Ou monte `version` à la main dans `package.json`, puis `git commit` et `git push`.
+3. GitHub Actions construit le .exe et crée la release `vX.Y.Z` tout seul. Les joueurs reçoivent la mise à jour
+   au prochain lancement (ou dans les 30 min si le jeu est ouvert) : le jeu propose « Redémarrer maintenant ».
+   (Si la version de `package.json` a déjà une release, rien n'est reconstruit : il faut la monter.)
 
 ## Détails
 - **F9** : chercher une mise à jour à la main. **F11** : plein écran.

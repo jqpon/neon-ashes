@@ -21,6 +21,6 @@
     "directories": { "output": "dist" },
     "win": { "target": "nsis", "icon": "build/icon.png" },
     "nsis": { "oneClick": true, "perMachine": false, "deleteAppDataOnUninstall": false },
-    "publish": [{ "provider": "github", "owner": "jqpon", "repo": "neon-ashes" }]
+    "publish": [{ "provider": "github", "owner": "jqpon", "repo": "neon-ashes", "releaseType": "release" }]
   }
 }
